@@ -1,0 +1,264 @@
+/* fontfamily links */
+@font-face {
+  src: url(../font/poppins/poppins-regular.ttf);
+  font-family: poppins-regular;
+}
+@font-face {
+  src: url(../font/poppins/poppins-medium.ttf);
+  font-family: poppins-medium;
+}
+@font-face {
+  src: url(../font/poppins/poppins-bold.ttf);
+  font-family: poppins-bold;
+}
+@font-face {
+  src: url(../font/roboto/static/roboto-regular.ttf);
+  font-family: roboto-regular;
+}
+@font-face {
+  src: url(../font/rubik/static/rubik-bold.ttf);
+  font-family: rubik-bold;
+}
+@font-face {
+  src: url(../fontawesome/webfonts/fa-regular-400.woff2);
+  font-family: fa-regular;
+}
+@font-face {
+  src: url(../fontawesome/webfonts/fa-brands-400.woff2);
+  font-family: fa-brands-400;
+}
+@font-face {
+  src: url(../fontawesome/webfonts/fa-solid-900.woff2);
+  font-family: fa-solid;
+}
+@font-face {
+  src: url(../fontawesome/webfonts/fa-v4compatibility.woff2);
+  font-family: fa-v4compatibility;
+}
+/* common start */
+:root{
+  --bg_g: #F0FFF0;
+  --red: #FD511A;
+  --green: #21B573;
+  --black: #000000;
+  --white: #ffffff;
+  --pop: "Poppins", sans-serif;
+  --rob: "Roboto", sans-serif;
+}
+body{
+  font-family: var(--pop);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--black);
+}
+/* common end */
+
+/* header start here */
+header{
+  padding: 15px 0;
+  background-color: var(--bg_g);
+}
+.nav_c{}
+.logo{}
+.n_btn{}
+.menu ul li a{
+  padding: 0 20px !important;
+  color: var(--black);
+}
+.menu ul li a:hover{
+  color: var(--red);
+}
+.btn_cm{
+  background-color: var(--green);
+  border-radius: 33px;
+  font-family: var(--rob);
+  color: var(--white);
+}
+.btn_menu{
+  margin-left: 15px;
+  padding: 12px 28px;
+}
+.btn_cm:hover{
+  background-color: var(--red);
+  color: var(--white);
+}
+.btn_cm:active{
+  background-color: var(--red) !important;
+  color: var(--white) !important;
+}
+
+.menu{}
+.menu{}
+/* header end here */
+
+/* banner start here */
+.banner{
+  background-color: var(--bg_g);
+  padding-bottom: 65px;
+}
+
+.b_text{}
+.b_p1{
+  color: var(--red);
+}
+.b_h1{
+  margin: 10px 105px 20px 0;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 70px;
+}
+.b_h1 span{
+  color: var(--green);
+}
+.b_p2{
+  line-height: 36px;
+}
+.btn_get{
+  margin-top: 15px;
+  padding: 12px 36px;
+}
+
+.b_img{}
+
+/* banner end here */
+
+/* feature starts here */
+.feature{}
+.c_padding{
+  padding-bottom: 100px;
+}
+.f_content{
+  margin: 45px 0 0;
+  padding: 50px 0;
+  background-color: var(--bg_g);
+  border-radius: 10px;
+  transition: .33s linear;
+}
+.f_img{
+  width: 75px;
+  height: 80px;
+}
+.f_img img{}
+.f_h2{
+  margin: 20px 0 0;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--black);
+}
+.f_p{}
+.f_content:hover{
+  background-color: var(--white);
+  box-shadow: 0px 20px 40px 0px #0000001A;
+}
+.{}
+
+/* feature end here */
+
+/* online course start here */
+.course{}
+.cm_title{}
+.cm_h2{
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--black);
+}
+.c_content{
+  margin: 60px 0 0;
+  padding: 25px 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0px 10px 40px 0px #0000001A;
+}
+.c_img{}
+.c_img img{
+  border-radius: 10px;
+}
+.c_h2{
+  margin: 20px 0 5px;
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--black);
+}
+.c_p{}
+.btn_course{
+  margin: 20px 0 35px;
+  padding: 8px 28px;
+}
+
+.c_footer{}
+.cf_left{}
+.cf_right{}
+
+.c_icon{}
+.c_text{
+  font-weight: 500;
+}
+.lii:not(:last-child) {
+  margin-right: 3px;
+}
+/* online course end here */
+
+/* testimonial start here */
+.testimonial{
+  padding-bottom: 100px;
+}
+.t_item{
+  margin-top: 60px;
+}
+.t_img{}
+.t_img img{}
+.t_text{}
+.t_text p{
+  font-size: 14px;
+  line-height: 30px;
+}
+/* testimonial ends here */
+/* footer starts here */
+
+footer{
+  
+}
+.footer_content{
+  margin: 45px 0 0;
+  padding: 50px 0 0 0;
+  background-color: var(--black);}
+.f_p{
+  margin-right: 10px;
+  line-height: 30px;
+  color: var(--white);
+  text-align: center;
+}
+.f_h3{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 30px;
+    color: var(--white);
+}
+.f_link li a{
+  margin-bottom: 18px;
+  text-decoration: none;
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  color: var(--white) !important;
+}
+.copyright{
+  padding: 40px 0 0;
+  color: var(--white);
+}
+.copyright_a{
+  text-decoration: none;
+  color: var(--white);
+  transition: .33s linear;
+}
+.copyright_a:hover{
+  color: var(--red);
+}
+/* .f_padding{
+  padding: 0;
+  margin: 0;
+} */
+.{}
+.{}
+/* footer end here */
